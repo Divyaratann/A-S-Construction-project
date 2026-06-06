@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&S Construction & Developer Associates</title>
+    <link rel="stylesheet" href="styles.css?v=1.6">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>A&S <span>Construction</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#why-choose-us" class="nav-link">Why Us</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <button class="btn-primary-sm" onclick="scrollToSection('contact')">Get Quote</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero grid-blueprint">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-text-block animate-reveal">
+                <span class="brand-tag">A&S Construction & Developer Associates</span>
+                <h1 class="jakarta-heading">BUILDING INDIA'S FUTURE<br>WITH INNOVATION,<br>QUALITY & EXCELLENCE</h1>
+                <p class="hero-subheadline">Delivering world-class residential, commercial and infrastructure projects with unmatched engineering expertise and quality assurance.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('contact')">Get Free Quote</button>
+                    <button class="btn-secondary" onclick="scrollToSection('projects')">Explore Projects</button>
+                </div>
+            </div>
+            <!-- Hero Trust Bar - 4 Horizontal Glass Cards along the bottom of the hero -->
+            <div class="hero-trust-bar">
+                <div class="trust-card">
+                    <i class="fas fa-building trust-card-icon"></i>
+                    <h3>100+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fas fa-calendar-alt trust-card-icon"></i>
+                    <h3>15+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fas fa-smile trust-card-icon"></i>
+                    <h3>500+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fas fa-certificate trust-card-icon"></i>
+                    <h3>ISO Certified</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Stats Bar -->
+    <section id="stats-bar" class="stats-bar-section">
+        <div class="container">
+            <div class="stats-bar-grid">
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h3 data-val="100">0</h3>
+                    </div>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h3 data-val="15">0</h3>
+                    </div>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h3 data-val="500">0</h3>
+                    </div>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number-wrapper">
+                        <h3 data-val="99" data-percent="true">0</h3>
+                    </div>
+                    <p>On-Time Delivery Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-card" id="aboutImageCard">
+                            <img src="static/about-team.png" alt="Construction team inspecting project site" class="building-img">
+                            <div class="about-image-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag">WHO WE ARE</span>
+                    <h2>A&S Construction & Developer Associates</h2>
+                    <p>A&S Construction & Developer Associates is an elite construction and infrastructure firm handling ₹100+ crore commercial, residential, and infrastructure developments. With engineering precision, high-end design intelligence, and complete operational transparency, we bring complex architectural visions to reality.</p>
+                    
+                    <!-- About Section Tabs -->
+                    <div class="about-tabs">
+                        <div class="tab-buttons">
+                            <button class="tab-btn active" data-tab="mission">Our Mission</button>
+                            <button class="tab-btn" data-tab="vision">Our Vision</button>
+                            <button class="tab-btn" data-tab="values">Core Values</button>
+                        </div>
+                        <div class="tab-content">
+                            <div class="tab-panel active" id="mission">
+                                <p>To lead the construction industry by delivering high-quality, sustainable, and innovative infrastructure projects. We strive to exceed client expectations through exceptional craftsmanship, engineering integrity, and timely execution.</p>
+                                <ul class="gold-bullet-list">
+                                    <li><i class="fas fa-check-circle"></i> Delivering uncompromising build quality</li>
+                                    <li><i class="fas fa-check-circle"></i> Sustainable and green building practices</li>
+                                    <li><i class="fas fa-check-circle"></i> Transparent and ethical project execution</li>
+                                </ul>
+                            </div>
+                            <div class="tab-panel" id="vision">
+                                <p>To be India's most trusted and preferred infrastructure partner, recognized globally for engineering excellence, safety standards, and transforming urban landscapes with iconic commercial and residential structures.</p>
+                                <ul class="gold-bullet-list">
+                                    <li><i class="fas fa-check-circle"></i> Pioneering smart-city infrastructure development</li>
+                                    <li><i class="fas fa-check-circle"></i> Achieving zero-accident safety performance</li>
+                                    <li><i class="fas fa-check-circle"></i> Integrating cutting-edge BIM and design tech</li>
+                                </ul>
+                            </div>
+                            <div class="tab-panel" id="values">
+                                <p>Our operations are guided by a core philosophy that ensures every project reflects our commitment to professionalism, engineering accuracy, and client partnership.</p>
+                                <ul class="gold-bullet-list">
+                                    <li><i class="fas fa-check-circle"></i> <strong>Integrity:</strong> Honest and transparent client transactions</li>
+                                    <li><i class="fas fa-check-circle"></i> <strong>Excellence:</strong> Precision engineering in every detail</li>
+                                    <li><i class="fas fa-check-circle"></i> <strong>Innovation:</strong> Adopting modern technology & systems</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Message Section -->
+    <section id="director" class="director-section grid-blueprint">
+        <div class="container">
+            <div class="director-container">
+                <div class="director-image">
+                    <div class="director-img-wrapper" id="directorImageCard">
+                        <img src="static/director.png" alt="Executive Director A&S Construction" class="director-portrait">
+                        <div class="director-overlay"></div>
+                    </div>
+                </div>
+                <div class="director-text-content">
+                    <span class="section-tag">LEADERSHIP MESSAGE</span>
+                    <h2>Message from our Director</h2>
+                    <blockquote class="director-quote">
+                        "At A&S Construction, we don't just build structures; we build trust, relationships, and legacy. Every brick laid and every plan drawn is backed by our unwavering commitment to precision, transparency, and engineering quality. We are proud to play a major role in shaping India's future infrastructure."
+                    </blockquote>
+                    <p class="director-message-body">
+                        For over a decade, we have partnered with public and private developers to execute complex, multi-scale engineering projects. By integrating state-of-the-art building information modeling, eco-friendly materials, and highly trained personnel, we guarantee safety, efficiency, and compliance. Our team remains focused on creating landmarks that reflect durability and contemporary architectural excellence.
+                    </p>
+                    <div class="director-signature">
+                        <h4 class="director-name">Ayush Srivastava</h4>
+                        <p class="director-title">Founder & Managing Director</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services grid-blueprint">
+        <div class="container">
+            <span class="section-tag center">WHAT WE OFFER</span>
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Residential Construction</h3>
+                    <p>Custom homes, modern luxury villas, and smart residential developments with turnkey interior detailing.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Commercial Construction</h3>
+                    <p>Glass corporate skyscrapers, premium retail shopping plazas, and highly functional office parks.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Industrial Construction</h3>
+                    <p>Large-scale manufacturing facilities, modern logistics warehouse structures, and cold-storage parks.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3>Infrastructure Projects</h3>
+                    <p>Highway expressways, flyovers, bridge engineering, and multi-scale transit hubs built to withstand generations.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Renovation & Remodeling</h3>
+                    <p>Architectural facade updates, high-end layouts, retrofitting, and major structural renewals.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Architectural Design</h3>
+                    <p>Luxury building plans, blueprint schematics, interior spacing, and photorealistic 3D rendering visuals.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 7 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3>Interior Design</h3>
+                    <p>Premium spatial planning, custom furniture integration, custom lighting schemes, and luxury finishes.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Card 8 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Project Management</h3>
+                    <p>Comprehensive supervision, safety audits, planning timelines, and absolute quality assurance.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us" class="why-choose-us">
+        <div class="container">
+            <span class="section-tag center">WHY CHOOSE US</span>
+            <h2>Engineered For Perfection</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>Experienced Engineers</h3>
+                    <p>Led by chartered engineers, designer associates, and certified project managers.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-award"></i></div>
+                    <h3>Quality Assurance</h3>
+                    <p>Strict quality standards, materials certifications, and visual checks at each stage.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>Timely Delivery</h3>
+                    <p>Rigorous management controls and schedule tracking to hand over on time.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Advanced Technology</h3>
+                    <p>Integration of BIM, modern architectural design software, and drone mapping.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-search-dollar"></i></div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Clear, detailed itemized quotes with absolutely zero hidden charges.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Rigorous Safety Standards</h3>
+                    <p>Strict site safety protocols, mandatory PPE, and zero-accident target regulations.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Sustainable Construction</h3>
+                    <p>Green building designs, solar panels, rainwater structures, and low waste.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Dedicated Client Support</h3>
+                    <p>Single point of contact, weekly progress reports, and 24/7 post-handover assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process grid-blueprint">
+        <div class="container">
+            <span class="section-tag center">OUR METHODOLOGY</span>
+            <h2>Construction Work Flow</h2>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <!-- Step 1 -->
+                <div class="timeline-step">
+                    <div class="step-number">01</div>
+                    <div class="step-card">
+                        <h3>Consultation</h3>
+                        <p>Initial meeting, requirement gathering, and project objectives alignment.</p>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="timeline-step">
+                    <div class="step-number">02</div>
+                    <div class="step-card">
+                        <h3>Planning</h3>
+                        <p>Feasibility testing, cost estimates, site analysis, and milestones scheduling.</p>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="timeline-step">
+                    <div class="step-number">03</div>
+                    <div class="step-card">
+                        <h3>Design</h3>
+                        <p>Structural layout designs, blueprints, 3D visual mockups, and approvals.</p>
+                    </div>
+                </div>
+                <!-- Step 4 -->
+                <div class="timeline-step">
+                    <div class="step-number">04</div>
+                    <div class="step-card">
+                        <h3>Construction</h3>
+                        <p>Site excavation, concrete engineering, structural masonry, and utilities.</p>
+                    </div>
+                </div>
+                <!-- Step 5 -->
+                <div class="timeline-step">
+                    <div class="step-number">05</div>
+                    <div class="step-card">
+                        <h3>Quality Inspection</h3>
+                        <p>Detailed architectural inspection, safety audits, and material integrity compliance checks.</p>
+                    </div>
+                </div>
+                <!-- Step 6 -->
+                <div class="timeline-step">
+                    <div class="step-number">06</div>
+                    <div class="step-card">
+                        <h3>Handover</h3>
+                        <p>Final inspections, finishing handover, occupation certification, and onboarding.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <span class="section-tag center">PORTFOLIO</span>
+            <h2>Our Architectural Projects</h2>
+            
+            <!-- Category Filters -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="Residential">Residential</button>
+                <button class="filter-btn" data-filter="Commercial">Commercial</button>
+                <button class="filter-btn" data-filter="Industrial">Industrial</button>
+                <button class="filter-btn" data-filter="Infrastructure">Infrastructure</button>
+            </div>
+            
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects loaded dynamically from script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <span class="section-tag center">VISUAL INSIGHTS</span>
+            <h2>On-Site Construction Progress</h2>
+            <div class="gallery-masonry">
+                <!-- Item 1 -->
+                <div class="gallery-item size-tall">
+                    <img src="static/hero-project.png" alt="Wide drone view of luxury corporate skyscraper site">
+                    <div class="gallery-item-overlay">
+                        <h4>Drone Perspective</h4>
+                        <p>Commercial Skyline Site</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="gallery-item">
+                    <img src="static/about-team.png" alt="Engineering team analyzing site plans">
+                    <div class="gallery-item-overlay">
+                        <h4>Site Inspection</h4>
+                        <p>Chartered Engineers Team</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="gallery-item size-wide">
+                    <img src="static/about-building.png" alt="Contemporary luxury glass building facade details">
+                    <div class="gallery-item-overlay">
+                        <h4>Facade Installation</h4>
+                        <p>Premium Glass Corporate Plaza</p>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="gallery-item">
+                    <img src="static/project_residential.png" alt="Luxury residential complex construction progress">
+                    <div class="gallery-item-overlay">
+                        <h4>Structure Completion</h4>
+                        <p>Luxury Residential Towers</p>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="gallery-item size-tall">
+                    <img src="static/project_commercial.png" alt="Commercial skyscraper facade glass installation">
+                    <div class="gallery-item-overlay">
+                        <h4>Glass Curtain Wall</h4>
+                        <p>Premium Corporate Tower</p>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="gallery-item">
+                    <img src="static/project_eco.png" alt="Sustainable green residential construction site">
+                    <div class="gallery-item-overlay">
+                        <h4>Green Development</h4>
+                        <p>Eco-Friendly Residential Site</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <span class="section-tag center">TESTIMONIALS</span>
+            <h2>Trusted by homeowners,<br>developers and commercial clients</h2>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"A&S Construction delivered our luxury commercial skyscraper ahead of schedule. Their engineering precision, material quality, and transparency was outstanding."</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="static/client_rajesh.png" alt="Rajesh Sharma">
+                        </div>
+                        <div class="client-info">
+                            <h4>Rajesh Sharma</h4>
+                            <p>Managing Director, Innovate Corp</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Building our dream home with A&S was a seamless experience. Their attention to detail in residential architecture and interior finishes is truly world-class."</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="static/client_priya.png" alt="Priya Patel">
+                        </div>
+                        <div class="client-info">
+                            <h4>Priya Patel</h4>
+                            <p>Homeowner, Luxury Villa Indore</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Excellent infrastructure capability. They handled our elevated corridor transit structures with zero-safety issues and remarkable structural speed."</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="static/client_vikram.png" alt="Vikram Malhotra">
+                        </div>
+                        <div class="client-info">
+                            <h4>Vikram Malhotra</h4>
+                            <p>VP Projects, Nexus Infrastructure</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"A&S Developer Associates brought unmatched scale and precision to our mixed-use township project. Their execution capability is in line with the nation's top contractors."</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="static/client_aditya.png" alt="Aditya Singhal">
+                        </div>
+                        <div class="client-info">
+                            <h4>Aditya Singhal</h4>
+                            <p>Chief Projects Officer, Landmark Developments</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Collaborating with A&S is a delight for any architect. Their commitment to translation of structural design and complex facades into real physical forms is flawless."</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="static/client_meera.png" alt="Meera Nair">
+                        </div>
+                        <div class="client-info">
+                            <h4>Meera Nair</h4>
+                            <p>Principal Architect, Studio Nair & Associates</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">★★★★★</div>
+                        <p class="quote">"Their capability in retail mall construction is superb. A&S delivered our flagship retail plaza in record time with premium quality and absolute transparency."</p>
+                    </div>
+                    <div class="client-profile">
+                        <div class="client-avatar">
+                            <img src="static/client_karan.png" alt="Karan Johar">
+                        </div>
+                        <div class="client-info">
+                            <h4>Karan Johar</h4>
+                            <p>MD, Prime Retail Estates</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Compliances Section -->
+    <section id="certifications" class="certifications-section grid-blueprint">
+        <div class="container">
+            <span class="section-tag center">COMPLIANCES & CREDENTIALS</span>
+            <h2>Corporate Certifications</h2>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>ISO 9001:2015</h3>
+                    <p>Quality Management System certified for delivering infrastructure and real estate projects under international quality standards.</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>ISO 45001:2018</h3>
+                    <p>Occupational Health & Safety management certification guaranteeing advanced safety protocol implementation across all construction zones.</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>LEED Certified</h3>
+                    <p>Green building compliance certification, guaranteeing ecological balance, eco-friendly materials, and low-carbon carbon footprints.</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="fas fa-gavel"></i></div>
+                    <h3>RERA Compliant</h3>
+                    <p>Fully compliant with the Real Estate Regulatory Authority standards, ensuring transparency, security, and prompt delivery timelines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards & Achievements Section -->
+    <section id="awards" class="awards-section">
+        <div class="container">
+            <span class="section-tag center">RECOGNITIONS</span>
+            <h2>Awards & Achievements</h2>
+            <div class="awards-grid">
+                <div class="award-card">
+                    <div class="award-badge"><i class="fas fa-trophy"></i></div>
+                    <span class="award-year">2025</span>
+                    <h3>Best Infrastructure Company</h3>
+                    <p>Awarded at the National Real Estate Excellence Summit for demonstrating superior engineering in commercial high-rise projects.</p>
+                </div>
+                <div class="award-card">
+                    <div class="award-badge"><i class="fas fa-medal"></i></div>
+                    <span class="award-year">2024</span>
+                    <h3>Safety Excellence Award</h3>
+                    <p>Presented by the Council for Industrial Safety for maintaining over 5 million safe hours with zero accidents across multiple active sites.</p>
+                </div>
+                <div class="award-card">
+                    <div class="award-badge"><i class="fas fa-crown"></i></div>
+                    <span class="award-year">2023</span>
+                    <h3>Quality Leader of the Year</h3>
+                    <p>Awarded to A&S Construction for implementing stringent quality audit metrics and material control procedures in residential projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Logo Carousel -->
+    <section id="trusted-by" class="trusted-by">
+        <div class="container">
+            <div class="marquee-wrapper">
+                <div class="marquee-track">
+                    <span>L&T Construction</span>
+                    <span>Tata Projects</span>
+                    <span>DLF Group</span>
+                    <span>Sobha Realty</span>
+                    <span>Brigade Group</span>
+                    <span>Jindal Steel</span>
+                    <!-- Duplicate for infinite loop -->
+                    <span>L&T Construction</span>
+                    <span>Tata Projects</span>
+                    <span>DLF Group</span>
+                    <span>Sobha Realty</span>
+                    <span>Brigade Group</span>
+                    <span>Jindal Steel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact grid-blueprint">
+        <div class="container">
+            <span class="section-tag center">GET IN TOUCH</span>
+            <h2>Initiate Your Project</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <!-- Address Card -->
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Corporate Office</h4>
+                            <p>A&S Plaza, 3rd Floor, Commercial Hub, Indore, MP</p>
+                        </div>
+                    </div>
+                    <!-- Phone Card -->
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone Details</h4>
+                            <p>+91 7089399627</p>
+                            <p>+91 9999999999</p>
+                        </div>
+                    </div>
+                    <!-- Email Card -->
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Enquiries</h4>
+                            <p>asconstructiondeveloper2020@gmail.com</p>
+                        </div>
+                    </div>
+                    <!-- Working Hours Card -->
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon - Sat: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    <!-- Styled Blueprint Map Placeholder -->
+                    <div class="blueprint-map">
+                        <div class="map-grid"></div>
+                        <div class="map-pin"><i class="fas fa-city"></i></div>
+                        <span>Interactive Site Map Grid</span>
+                    </div>
+                </div>
+                <!-- Contact Form -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="from_name">Full Name</label>
+                        <input type="text" id="from_name" name="from_name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="from_email">Email Address</label>
+                        <input type="email" id="from_email" name="from_email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="from_phone">Phone Number</label>
+                        <input type="tel" id="from_phone" name="from_phone" placeholder="+91 98765 43210">
+                    </div>
+                    <div class="form-group">
+                        <label for="project_type">Project Type</label>
+                        <select id="project_type" name="project_type" required>
+                            <option value="">Select Category</option>
+                            <option value="Residential">Residential Development</option>
+                            <option value="Commercial">Commercial Skyscraper</option>
+                            <option value="Industrial">Industrial Warehouse</option>
+                            <option value="Infrastructure">Infrastructure Project</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Detailed Message</label>
+                        <textarea id="message" name="message" placeholder="Provide details about size, location, and requirements..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" id="submitBtn" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Inquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Consultation Section -->
+    <section id="cta-banner" class="cta-banner-section grid-blueprint">
+        <div class="container">
+            <div class="cta-banner-content">
+                <div class="cta-text">
+                    <h2>Ready to Build Your Next Landmark?</h2>
+                    <p>Partner with India's premium engineering and construction firm. Get a detailed technical consultation and itemized project quotation today.</p>
+                </div>
+                <div class="cta-action">
+                    <button class="btn-primary" onclick="scrollToSection('contact')">Schedule Consultation <i class="fas fa-chevron-right"></i></button>
+                    <a href="https://wa.me/917089399627" class="btn-secondary" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>A&S Construction</h3>
+                    <p>Building India's Future with Excellence & Innovation. Sophisticated architectural designs and turnkey solutions.</p>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/917089399627" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Core Services</h4>
+                    <ul>
+                        <li><a href="#services">Residential Construction</a></li>
+                        <li><a href="#services">Commercial towers</a></li>
+                        <li><a href="#services">Industrial warehouses</a></li>
+                        <li><a href="#services">Architectural layouts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>asconstructiondeveloper2020@gmail.com</p>
+                    <p>+91 7089399627</p>
+                    <p>Office: Indore, Madhya Pradesh</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 A&S Construction & Developer Associates. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=1.6"></script>
+</body>
+</html>

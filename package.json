@@ -1,0 +1,37 @@
+{
+  "name": "as-construction-website",
+  "version": "1.0.0",
+  "description": "Website for A&S Construction & Developer Associates",
+  "main": "index.html",
+  "scripts": {
+    "start": "python app.py",
+    "start-dotnet": "cd ASConstruction.API && dotnet run",
+    "start-java": "cd ASConstruction-Java && mvn spring-boot:run",
+    "dev": "python app.py",
+    "build": "echo 'No build process needed for static files'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "construction",
+    "website",
+    "frontend",
+    "backend",
+    "api",
+    "responsive"
+  ],
+  "author": "A&S Construction & Developer Associates",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "local"
+  },
+  "bugs": {
+    "url": "mailto:asconstructiondeveloper2020@gmail.com"
+  },
+  "homepage": ".",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
