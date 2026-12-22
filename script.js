@@ -87,22 +87,34 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// Architectural capabilities & project concepts for a newly launched construction firm
+// Architectural capabilities & project concepts for A & S Vertex Construction
 const projectsData = [
     {
         id: 1,
         title: "Modern Luxury Villas & Residences",
-        description: "Custom-designed independent bungalows, duplexes, and residential builds crafted with 3D spatial planning, Vastu-compliant layouts, and premium turnkey finishes.",
+        description: "Custom-designed independent bungalows, luxury villas, and duplex homes crafted with 3D spatial planning, Vastu-compliant layouts, and turnkey finishes.",
         image: "static/project_residential.png",
-        tags: ["Residential", "Custom Villas", "Turnkey"],
+        tags: ["Residential", "Luxury Villas", "Turnkey"],
         status: "Ready to Build",
-        location: "Indore & MP Region",
+        location: "Gorakhpur & UP Region",
         area: "Custom Plot Sizes",
         completion: "3D + Structural",
         type: "Residential"
     },
     {
         id: 2,
+        title: "Government & Institutional Projects",
+        description: "Public buildings, educational campuses, civic centers, and institutional civil contracting executed with strict tender compliance, safety, and IS-Code standards.",
+        image: "static/about-team.png",
+        tags: ["Government", "Civic Works", "Tender Ready"],
+        status: "Public & Civic",
+        location: "Gorakhpur & UP Region",
+        area: "Institutional Scale",
+        completion: "Audit Compliant",
+        type: "Government"
+    },
+    {
+        id: 3,
         title: "Commercial Plazas & Office Spaces",
         description: "Contemporary corporate offices, retail showrooms, and mixed-use commercial hubs engineered with modern glass curtain facades and efficient floor plates.",
         image: "static/project_commercial.png",
@@ -114,52 +126,40 @@ const projectsData = [
         type: "Commercial"
     },
     {
-        id: 3,
+        id: 4,
         title: "Industrial Warehouses & Logistics",
         description: "High-span industrial sheds, manufacturing units, and storage hubs built with heavy-duty tremie flooring, PEB structures, and efficient loading bays.",
         image: "static/hero-project.png",
         tags: ["Industrial", "PEB & Civil", "Heavy Load"],
         status: "Industrial Ready",
-        location: "Industrial Belts & SEZs",
+        location: "Industrial Belts & Zones",
         area: "Custom Clear Span",
         completion: "High-Load Specs",
         type: "Industrial"
     },
     {
-        id: 4,
-        title: "Eco-Smart Sustainable Homes",
-        description: "Energy-conscious residential architecture featuring solar-ready roofing, rainwater harvesting pits, cross-ventilation, and low-heat exterior materials.",
-        image: "static/project_eco.png",
-        tags: ["Eco-Smart", "Solar Ready", "Green Design"],
-        status: "Green Concept",
-        location: "Indore & Nearby Cities",
-        area: "1,500 - 10,000+ Sq. Ft.",
-        completion: "Sustainable Specs",
-        type: "Residential"
-    },
-    {
         id: 5,
-        title: "Heritage & Commercial Renovations",
-        description: "Structural retrofitting, modern facade upgrades, and complete interior remodeling for residential homes, showrooms, and heritage properties.",
-        image: "static/project_heritage.png",
-        tags: ["Renovation", "Facade Upgrade", "Interiors"],
-        status: "Turnkey Fit-Out",
-        location: "Homes & Retail Spaces",
-        area: "Full Interior & Exterior",
-        completion: "Zero-Hassle Execution",
-        type: "Commercial"
-    },
-    {
-        id: 6,
-        title: "Site Development & Civil Works",
-        description: "Township internal roads, stormwater drainage networks, boundary walls, and foundational civil engineering works built strictly to IS standards.",
+        title: "Complete Civil Infrastructure",
+        description: "Township roads, stormwater drainage networks, boundary structures, and foundational civil engineering works built strictly to IS standards.",
         image: "static/about-building.png",
         tags: ["Infrastructure", "Civil Works", "Site Prep"],
         status: "Civil Execution",
-        location: "Plots & Townships",
+        location: "Gorakhpur & UP",
         area: "End-to-End Civil Scope",
         completion: "IS-Code Compliant",
         type: "Infrastructure"
+    },
+    {
+        id: 6,
+        title: "Interior Solutions & Eco Homes",
+        description: "Bespoke interior design, facade remodeling, rainwater harvesting, and solar-ready smart spaces blending modern aesthetics with practical durability.",
+        image: "static/project_eco.png",
+        tags: ["Interior Solutions", "Eco-Smart", "Renovation"],
+        status: "Turnkey Fit-Out",
+        location: "Residential & Commercial",
+        area: "Full Interior & Facade",
+        completion: "Custom Finishes",
+        type: "Residential"
     }
 ];
 

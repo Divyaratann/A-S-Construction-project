@@ -17,7 +17,7 @@ To enable actual email notifications, follow these steps:
 EMAIL_SETTINGS = {
     'smtp_server': 'smtp.gmail.com',
     'smtp_port': 587,
-    'email_address': 'asconstructiondeveloper2020@gmail.com',
+    'email_address': 'asvertexconstruction@gmail.com',
     'email_password': 'YOUR_APP_PASSWORD_HERE',  # Replace with your Gmail App Password
     'use_tls': True
 }

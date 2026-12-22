@@ -53,7 +53,7 @@ def send_test_contact(contact_data):
 def main():
     print("A&S Construction - Email Notification Test")
     print("=" * 50)
-    print(f"Email notifications will be sent to: asconstructiondeveloper2020@gmail.com")
+    print(f"Email notifications will be sent to: asvertexconstruction@gmail.com")
     print(f"Test started at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print("=" * 50)
     
@@ -64,7 +64,7 @@ def main():
         
         success = send_test_contact(contact)
         if success:
-            print(f"   Email notification sent to asconstructiondeveloper2020@gmail.com")
+            print(f"   Email notification sent to asvertexconstruction@gmail.com")
         
         print("-" * 30)
     

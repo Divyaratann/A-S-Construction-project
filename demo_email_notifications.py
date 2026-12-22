@@ -56,7 +56,7 @@ def demonstrate_contact_form():
             
             print("EMAIL NOTIFICATION SENT TO:")
             print("-" * 30)
-            print("Email: asconstructiondeveloper2020@gmail.com")
+            print("Email: asvertexconstruction@gmail.com")
             print()
             
             print("EMAIL CONTENT:")
@@ -126,7 +126,7 @@ def main():
         print("1. Customer filled out contact form on website")
         print("2. Form data was sent to Flask backend API")
         print("3. Data was saved to SQLite database")
-        print("4. Email notification was sent to asconstructiondeveloper2020@gmail.com")
+        print("4. Email notification was sent to asvertexconstruction@gmail.com")
         print("5. Customer received confirmation message")
         print()
         print("To enable actual email sending:")

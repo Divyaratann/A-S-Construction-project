@@ -23,7 +23,7 @@ app.config['DATABASE'] = os.getenv('DATABASE', 'construction.db')
 # Email configuration
 SMTP_SERVER = 'smtp.gmail.com'
 SMTP_PORT = 587
-EMAIL_ADDRESS = os.getenv('EMAIL_ADDRESS', 'asconstructiondeveloper2020@gmail.com')
+EMAIL_ADDRESS = os.getenv('EMAIL_ADDRESS', 'asvertexconstruction@gmail.com')
 EMAIL_PASSWORD = os.getenv('EMAIL_PASSWORD')  # Use app password for Gmail
 
 # For testing purposes, we'll use a simple print notification
