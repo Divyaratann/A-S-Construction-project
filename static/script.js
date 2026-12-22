@@ -195,7 +195,7 @@ function loadProjects(filter = 'all') {
                 <p>${project.description}</p>
                 <div class="project-tags">
                     ${project.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}
-                    <span class="tag" style="background: rgba(212, 175, 55, 0.15); color: var(--accent-gold);">${project.status}</span>
+                    <span class="tag tag-status">${project.status}</span>
                 </div>
                 <div class="project-meta-details">
                     <div class="meta-detail-item">
