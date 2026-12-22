@@ -52,6 +52,15 @@ body {
     color: var(--primary);
 }
 
+.admin-logo-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid rgba(212, 175, 55, 0.5);
+    flex-shrink: 0;
+}
+
 .sidebar-nav {
     display: flex;
     flex-direction: column;
