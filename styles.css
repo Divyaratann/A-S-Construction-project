@@ -231,7 +231,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-text-block .jakarta-heading {
-    font-size: clamp(48px, 5.5vw, 80px);
+    font-size: clamp(34px, 5.5vw, 80px);
     line-height: 1.05;
     font-weight: 800;
     text-transform: uppercase;
@@ -254,6 +254,7 @@ h1, h2, h3, h4 {
 
 .hero-buttons {
     display: flex;
+    flex-wrap: wrap;
     gap: 1.5rem;
     justify-content: center;
     margin-bottom: 2rem;
@@ -357,7 +358,42 @@ h1, h2, h3, h4 {
     background: var(--bg-slate);
 }
 
-.about h2, .services h2, .why-choose-us h2, .process h2, .projects h2, .testimonials h2, .contact h2 {
+.section-tag {
+    display: inline-block;
+    color: var(--accent-gold);
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    padding: 6px 16px;
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 30px;
+}
+
+.section-tag.center {
+    display: table;
+    margin: 0 auto 1rem;
+}
+
+.animate-reveal {
+    animation: heroReveal 0.9s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about h2, .services h2, .why-choose-us h2, .process h2, .projects h2, .gallery-section h2, .certifications-section h2, .awards-section h2, .testimonials h2, .contact h2 {
     text-align: center;
     font-size: 3rem;
     font-weight: 800;
@@ -365,6 +401,12 @@ h1, h2, h3, h4 {
     color: var(--white);
     font-family: 'Plus Jakarta Sans', sans-serif;
     letter-spacing: -0.5px;
+}
+
+.about-text h2 {
+    text-align: left;
+    font-size: 2.6rem;
+    margin-bottom: 1.5rem;
 }
 
 .about-content {
@@ -1109,6 +1151,18 @@ h1, h2, h3, h4 {
     border-top: 1px solid var(--glass-border);
 }
 
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.footer-section p {
+    line-height: 1.7;
+    margin-bottom: 0.6rem;
+}
+
 .footer-section h3,
 .footer-section h4 {
     margin-bottom: 1.5rem;
@@ -1136,9 +1190,9 @@ h1, h2, h3, h4 {
 
 .footer-bottom {
     text-align: center;
-    padding-top: 3rem;
+    padding-top: 2.5rem;
     border-top: 1px solid var(--glass-border);
-    color: #4b5563;
+    color: #64748b;
     font-size: 0.9rem;
 }
 
@@ -1157,7 +1211,9 @@ h1, h2, h3, h4 {
 .footer-social a:hover {
     color: var(--accent-blue);
     transform: translateY(-3px);
-}/* Dedicated Stats Bar Section */
+}
+
+/* Dedicated Stats / Commitment Bar Section */
 .stats-bar-section {
     background: var(--bg-slate);
     border-bottom: 1px solid var(--glass-border);
@@ -1175,7 +1231,8 @@ h1, h2, h3, h4 {
 .stats-bar-section .stat-item {
     text-align: center;
     border-right: 1px solid rgba(255, 255, 255, 0.08);
-    padding: 10px 20px;
+    border-radius: 16px;
+    padding: 18px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1359,6 +1416,15 @@ h1, h2, h3, h4 {
 .director-text-content {
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
+}
+
+.director-text-content h2 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+    text-align: left;
 }
 
 .director-quote {
@@ -1496,6 +1562,9 @@ h1, h2, h3, h4 {
     display: flex;
     flex-direction: column;
     align-items: center;
+    position: relative;
+    overflow: hidden;
+    transform-style: preserve-3d;
 }
 
 .cert-card:hover {
@@ -1743,12 +1812,20 @@ h1, h2, h3, h4 {
     .director-text-content {
         align-items: center;
     }
+    .director-text-content h2,
+    .about-text h2 {
+        text-align: center;
+    }
     .director-quote {
         text-align: center;
         border-left: none;
         border-top: 2px solid var(--accent-gold);
         border-bottom: 2px solid var(--accent-gold);
         padding: 1.5rem 0;
+    }
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.5rem;
     }
 }
 
@@ -1843,6 +1920,10 @@ h1, h2, h3, h4 {
     .stats-bar-grid {
         grid-template-columns: 1fr;
     }
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
 }
 
 /* Smooth Scrolling */
@@ -1886,7 +1967,7 @@ html {
 }
 
 /* 3D Tilt Card and Reflection Shine */
-.service-card, .project-card, .stat-item, .contact-item, .social-btn, .floating-badge, .feature-item, .step-card, .trust-card {
+.service-card, .project-card, .stat-item, .contact-item, .social-btn, .floating-badge, .feature-item, .step-card, .trust-card, .cert-card, .gallery-item {
     transform-style: preserve-3d;
     position: relative;
     transition: transform 0.1s ease, box-shadow 0.3s ease;
@@ -1906,12 +1987,12 @@ html {
 }
 
 /* 3D hover translations on child elements for deep layering */
-.service-card > *, .project-card > *, .stat-item > *, .contact-item > *, .feature-item > *, .step-card > *, .trust-card > * {
+.service-card > *, .project-card > *, .stat-item > *, .contact-item > *, .feature-item > *, .step-card > *, .trust-card > *, .cert-card > * {
     transform: translateZ(20px);
     transition: transform 0.3s ease;
 }
 
-.service-icon, .project-image, .stat-item h3, .contact-item i, .feature-icon, .step-number, .trust-card h3 {
+.service-icon, .project-image, .stat-item h3, .contact-item i, .feature-icon, .step-number, .trust-card h3, .cert-icon {
     transform: translateZ(45px);
 }
 

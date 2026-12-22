@@ -87,95 +87,83 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// Expanded projects data with Locations, Areas, Completion Years, and Categories
+// Architectural capabilities & project concepts for a newly launched construction firm
 const projectsData = [
     {
         id: 1,
-        title: "Modern Residential Complex",
-        description: "A contemporary residential development featuring luxury apartments with premium modern amenities and sustainable architectural design.",
+        title: "Modern Luxury Villas & Residences",
+        description: "Custom-designed independent bungalows, duplexes, and residential builds crafted with 3D spatial planning, Vastu-compliant layouts, and premium turnkey finishes.",
         image: "static/project_residential.png",
-        tags: ["Residential", "Luxury", "Smart Home"],
-        status: "Completed",
-        location: "Indore, Madhya Pradesh",
-        area: "1,20,000 Sq. Ft.",
-        completion: "2025",
+        tags: ["Residential", "Custom Villas", "Turnkey"],
+        status: "Ready to Build",
+        location: "Indore & MP Region",
+        area: "Custom Plot Sizes",
+        completion: "3D + Structural",
         type: "Residential"
     },
     {
         id: 2,
-        title: "Commercial Office Building",
-        description: "A 15-story corporate commercial complex with modern glass curtain walls and state-of-the-art HVAC systems.",
+        title: "Commercial Plazas & Office Spaces",
+        description: "Contemporary corporate offices, retail showrooms, and mixed-use commercial hubs engineered with modern glass curtain facades and efficient floor plates.",
         image: "static/project_commercial.png",
-        tags: ["Commercial", "Office", "Skyscraper"],
-        status: "In Progress",
-        location: "Mumbai, Maharashtra",
-        area: "3,50,000 Sq. Ft.",
-        completion: "2026",
+        tags: ["Commercial", "Retail & Office", "Modern Facade"],
+        status: "Design & Build",
+        location: "Urban Commercial Zones",
+        area: "Multi-Storey Scope",
+        completion: "RCC & Glass Tech",
         type: "Commercial"
     },
     {
         id: 3,
-        title: "Heritage Renovation Project",
-        description: "Restoration and safety modernization of a historic palace structure, preserving heritage details with modern glass integrations.",
-        image: "static/project_heritage.png",
-        tags: ["Renovation", "Heritage", "Restoration"],
-        status: "Completed",
-        location: "Udaipur, Rajasthan",
-        area: "45,000 Sq. Ft.",
-        completion: "2025",
-        type: "Commercial"
+        title: "Industrial Warehouses & Logistics",
+        description: "High-span industrial sheds, manufacturing units, and storage hubs built with heavy-duty tremie flooring, PEB structures, and efficient loading bays.",
+        image: "static/hero-project.png",
+        tags: ["Industrial", "PEB & Civil", "Heavy Load"],
+        status: "Industrial Ready",
+        location: "Industrial Belts & SEZs",
+        area: "Custom Clear Span",
+        completion: "High-Load Specs",
+        type: "Industrial"
     },
     {
         id: 4,
-        title: "Eco-Friendly Housing",
-        description: "Sustainable green housing tract featuring timber framing, solar panels, and rainwater storage tanks.",
+        title: "Eco-Smart Sustainable Homes",
+        description: "Energy-conscious residential architecture featuring solar-ready roofing, rainwater harvesting pits, cross-ventilation, and low-heat exterior materials.",
         image: "static/project_eco.png",
-        tags: ["Eco-friendly", "Sustainable", "Green"],
-        status: "Planning",
-        location: "Pune, Maharashtra",
-        area: "80,000 Sq. Ft.",
-        completion: "2026",
+        tags: ["Eco-Smart", "Solar Ready", "Green Design"],
+        status: "Green Concept",
+        location: "Indore & Nearby Cities",
+        area: "1,500 - 10,000+ Sq. Ft.",
+        completion: "Sustainable Specs",
         type: "Residential"
     },
     {
         id: 5,
-        title: "Shopping Mall Development",
-        description: "A luxury shopping mall containing modern retail stores, entertainment complexes, and multi-tier parking zones.",
-        image: "static/about-building.png",
-        tags: ["Commercial", "Retail", "Urban Hub"],
-        status: "In Progress",
-        location: "Bhopal, Madhya Pradesh",
-        area: "2,10,000 Sq. Ft.",
-        completion: "2026",
+        title: "Heritage & Commercial Renovations",
+        description: "Structural retrofitting, modern facade upgrades, and complete interior remodeling for residential homes, showrooms, and heritage properties.",
+        image: "static/project_heritage.png",
+        tags: ["Renovation", "Facade Upgrade", "Interiors"],
+        status: "Turnkey Fit-Out",
+        location: "Homes & Retail Spaces",
+        area: "Full Interior & Exterior",
+        completion: "Zero-Hassle Execution",
         type: "Commercial"
     },
     {
         id: 6,
-        title: "Industrial Logistics Park",
-        description: "Large-scale industrial logistics park designed for smart manufacturing, storage, and logistical operations.",
-        image: "static/hero-project.png",
-        tags: ["Industrial", "Logistics", "Manufacturing"],
-        status: "Completed",
-        location: "Pithampur, Madhya Pradesh",
-        area: "5,00,000 Sq. Ft.",
-        completion: "2025",
-        type: "Industrial"
-    },
-    {
-        id: 7,
-        title: "Metro Elevated Corridor",
-        description: "Elevated concrete structural metro corridor project spanning urban intersections for improved city transit.",
-        image: "static/hero-project.png",
-        tags: ["Infrastructure", "Transit", "Civil Engineering"],
-        status: "Completed",
-        location: "Indore, Madhya Pradesh",
-        area: "12.5 Kilometers",
-        completion: "2025",
+        title: "Site Development & Civil Works",
+        description: "Township internal roads, stormwater drainage networks, boundary walls, and foundational civil engineering works built strictly to IS standards.",
+        image: "static/about-building.png",
+        tags: ["Infrastructure", "Civil Works", "Site Prep"],
+        status: "Civil Execution",
+        location: "Plots & Townships",
+        area: "End-to-End Civil Scope",
+        completion: "IS-Code Compliant",
         type: "Infrastructure"
     }
 ];
 
-// Load projects dynamically with category filters
+// Load capabilities dynamically with category filters
 function loadProjects(filter = 'all') {
     if (!projectsGrid) return;
     projectsGrid.innerHTML = '';
@@ -187,11 +175,19 @@ function loadProjects(filter = 'all') {
     filteredProjects.forEach(project => {
         const projectCard = document.createElement('div');
         projectCard.className = 'project-card';
+        projectCard.style.cursor = 'pointer';
+        projectCard.addEventListener('click', () => {
+            const typeSelect = document.getElementById('project_type');
+            if (typeSelect) {
+                typeSelect.value = project.type;
+            }
+            scrollToSection('contact');
+        });
         projectCard.innerHTML = `
             <div class="project-image">
                 <img src="${project.image}" alt="${project.title}">
                 <div class="project-hover-overlay">
-                    <span>View Project &rarr;</span>
+                    <span>Discuss This Concept &rarr;</span>
                 </div>
             </div>
             <div class="project-content">
@@ -199,7 +195,7 @@ function loadProjects(filter = 'all') {
                 <p>${project.description}</p>
                 <div class="project-tags">
                     ${project.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}
-                    <span class="tag" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-gold);">${project.status}</span>
+                    <span class="tag" style="background: rgba(212, 175, 55, 0.15); color: var(--accent-gold);">${project.status}</span>
                 </div>
                 <div class="project-meta-details">
                     <div class="meta-detail-item">
@@ -211,8 +207,8 @@ function loadProjects(filter = 'all') {
                         <span>${project.area}</span>
                     </div>
                     <div class="meta-detail-item">
-                        <i class="fas fa-calendar-alt"></i>
-                        <span>Year: ${project.completion}</span>
+                        <i class="fas fa-layer-group"></i>
+                        <span>${project.completion}</span>
                     </div>
                     <div class="meta-detail-item">
                         <i class="fas fa-building"></i>
@@ -309,7 +305,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     
     // Set up viewport animations
-    const animateElements = document.querySelectorAll('.service-card, .project-card, .stat-item, .contact-item, .social-btn, .feature-item, .timeline-step, .trust-card, .cert-card, .award-card, .gallery-item, .director-img-wrapper, .director-text-content, .testimonial-card');
+    const animateElements = document.querySelectorAll('.service-card, .project-card, .stat-item, .contact-item, .social-btn, .feature-item, .timeline-step, .trust-card, .cert-card, .gallery-item, .director-img-wrapper, .director-text-content');
     animateElements.forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(30px)';
@@ -341,23 +337,27 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
-// Counter animation for stats
+// Counter animation for commitment metrics
 function animateCounters() {
     const counters = document.querySelectorAll('.stat-item h3');
     
     counters.forEach(counter => {
-        const target = parseInt(counter.getAttribute('data-val'));
+        const target = parseInt(counter.getAttribute('data-val'), 10);
+        const suffixAttr = counter.getAttribute('data-suffix');
         const isPercent = counter.getAttribute('data-percent') === 'true';
-        const increment = target / 80; // 80 frames
-        let current = 0;
+        const suffix = suffixAttr !== null ? suffixAttr : (isPercent ? '%' : '+');
+        const totalFrames = 45;
+        let frame = 0;
         
         const updateCounter = () => {
-            if (current < target) {
-                current += increment;
-                counter.textContent = Math.ceil(current) + (isPercent ? '%' : '+');
+            frame++;
+            const progress = Math.min(frame / totalFrames, 1);
+            const value = Math.round(target * progress);
+            counter.textContent = value + suffix;
+            if (frame < totalFrames) {
                 requestAnimationFrame(updateCounter);
             } else {
-                counter.textContent = target + (isPercent ? '%' : '+');
+                counter.textContent = target + suffix;
             }
         };
         
@@ -384,7 +384,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Initialize 3D Perspective Tilt for Premium Aesthetic
 function init3DTilt() {
-    const cards = document.querySelectorAll('.service-card, .project-card, .stat-item, .contact-item, .social-btn, #aboutImageCard, #directorImageCard, .floating-badge, .feature-item, .step-card, .trust-card, .gallery-item, .cert-card, .award-card, .testimonial-card');
+    const cards = document.querySelectorAll('.service-card, .project-card, .stat-item, .contact-item, .social-btn, #aboutImageCard, #directorImageCard, .floating-badge, .feature-item, .step-card, .trust-card, .gallery-item, .cert-card');
     
     cards.forEach(card => {
         // Add shine overlay

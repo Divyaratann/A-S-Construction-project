@@ -405,7 +405,7 @@ def update_contact_status(contact_id):
         
         cursor.execute('''
             UPDATE contacts
-            SET status = ?, updated_at = CURRENT_TIMESTAMP
+            SET status = ?
             WHERE id = ?
         ''', (new_status, contact_id))
         
