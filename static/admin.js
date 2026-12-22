@@ -1,4 +1,4 @@
-// Admin Dashboard Logic for A&S Construction
+// Admin Dashboard Logic for A & S Vertex Construction
 
 // Elements
 const contactsBody = document.getElementById('contactsBody');

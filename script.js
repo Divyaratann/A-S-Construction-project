@@ -1,4 +1,4 @@
-// JavaScript for A&S Construction Website
+// JavaScript for A & S Vertex Construction Website
 
 // Initialize EmailJS
 (function() {

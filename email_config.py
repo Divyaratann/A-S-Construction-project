@@ -1,5 +1,5 @@
 """
-Email Configuration for A&S Construction Website
+Email Configuration for A & S Vertex Construction Website
 ===============================================
 
 To enable actual email notifications, follow these steps:
@@ -63,7 +63,7 @@ Gmail App Password Setup:
 5. After enabling 2-Step Verification, go back to Security
 6. Under "Signing in to Google", click "App passwords"
 7. Select "Mail" and "Other (custom name)"
-8. Enter "A&S Construction Website" as the name
+8. Enter "A & S Vertex Construction Website" as the name
 9. Click "Generate"
 10. Copy the 16-character password (no spaces)
 11. Replace 'YOUR_APP_PASSWORD_HERE' in this file with that password
@@ -72,7 +72,7 @@ Note: Use the App Password, NOT your regular Gmail password!
 """
 
 if __name__ == "__main__":
-    print("A&S Construction - Email Configuration")
+    print("A & S Vertex Construction - Email Configuration")
     print("=" * 40)
     print(f"Email Address: {EMAIL_SETTINGS['email_address']}")
     print(f"SMTP Server: {EMAIL_SETTINGS['smtp_server']}")

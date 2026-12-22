@@ -100,8 +100,9 @@ h1, h2, h3, h4 {
     color: var(--white);
     font-family: 'Outfit', sans-serif;
     font-weight: 800;
-    font-size: 1.8rem;
-    letter-spacing: -1px;
+    font-size: clamp(1.2rem, 1.9vw, 1.65rem);
+    letter-spacing: -0.8px;
+    white-space: nowrap;
 }
 
 .nav-logo h2 span {
@@ -111,7 +112,7 @@ h1, h2, h3, h4 {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 2.5rem;
+    gap: clamp(1.2rem, 2vw, 2.2rem);
 }
 
 .nav-link {
@@ -1896,6 +1897,10 @@ h1, h2, h3, h4 {
 }
 
 @media (max-width: 576px) {
+    .nav-cta {
+        display: none;
+    }
+
     .hero-content .jakarta-heading {
         font-size: 42px !important;
         letter-spacing: -1px;
